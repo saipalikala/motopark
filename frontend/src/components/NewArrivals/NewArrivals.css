@@ -1,0 +1,157 @@
+.new-arrivals {
+  padding: 70px 0;
+  background: linear-gradient(
+    180deg,
+    #0c1022 0%,
+    #101633 100%
+  );
+  color: white;
+  overflow: hidden;
+}
+
+/* ================= HEADER ================= */
+
+.new-arrivals-header {
+  text-align: center;
+  margin-bottom: 40px;
+}
+
+.new-arrivals-header h2 {
+  font-size: 28px;
+  font-weight: 700;
+  letter-spacing: 1px;
+  margin-bottom: 8px;
+}
+
+.new-arrivals-header p {
+  font-size: 14px;
+  opacity: 0.7;
+}
+
+/* ================= MARQUEE ================= */
+
+.arr-marquee {
+  overflow: hidden;
+  position: relative;
+}
+
+.arr-track {
+  display: flex;
+  gap: 20px;
+  animation: scroll 28s linear infinite;
+}
+
+.arr-marquee:hover .arr-track {
+  animation-play-state: paused;
+}
+
+/* ================= CARD ================= */
+
+.arr-card {
+  min-width: 230px;
+  background: #141a35;
+  border-radius: 16px;
+  overflow: hidden;
+  transition: all 0.35s ease;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.25);
+}
+
+.arr-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 14px 30px rgba(0, 0, 0, 0.4);
+}
+
+/* ================= IMAGE ================= */
+
+.arr-image {
+  background: #0f1530;
+  height: 180px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.arr-image img {
+  display: block;
+}
+.arr-image img {
+  max-width: 85%;
+  max-height: 85%;
+  object-fit: contain;
+  transition: transform 0.4s ease;
+}
+
+.arr-card:hover .arr-image img {
+  transform: scale(1.05);
+}
+
+/* ================= INFO ================= */
+
+.arr-info {
+  padding: 14px 16px 18px;
+}
+
+.arr-info h4 {
+  font-size: 14px;
+  font-weight: 600;
+  margin-bottom: 4px;
+}
+
+.arr-info span {
+  font-size: 13px;
+  opacity: 0.75;
+}
+
+/* ================= SCROLL ANIMATION ================= */
+
+@keyframes scroll {
+  from {
+    transform: translateX(0);
+  }
+  to {
+    transform: translateX(-50%);
+  }
+}
+
+/* ================= RESPONSIVE ================= */
+
+@media (max-width: 1024px) {
+  .arr-card {
+    min-width: 200px;
+  }
+
+  .arr-image img {
+    height: 160px;
+  }
+}
+
+@media (max-width: 768px) {
+  .new-arrivals {
+    padding: 50px 0;
+  }
+
+  .arr-card {
+    min-width: 170px;
+  }
+
+  .arr-image img {
+    height: 140px;
+  }
+
+  .new-arrivals-header h2 {
+    font-size: 22px;
+  }
+}
+
+@media (max-width: 480px) {
+  .arr-card {
+    min-width: 150px;
+  }
+
+  .arr-image img {
+    height: 120px;
+  }
+
+  .arr-info h4 {
+    font-size: 13px;
+  }
+}

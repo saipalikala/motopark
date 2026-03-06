@@ -1,0 +1,336 @@
+/* ================= ADMIN LAYOUT ================= */
+
+.admin-container{
+display:flex;
+min-height:100vh;
+background:#f3f4f6;
+}
+
+/* SIDEBAR */
+
+.admin-sidebar{
+width:260px;
+background:#111827;
+color:white;
+padding:30px;
+display:flex;
+flex-direction:column;
+gap:18px;
+}
+
+.admin-sidebar h2{
+margin-bottom:10px;
+}
+
+.admin-sidebar a{
+color:white;
+text-decoration:none;
+padding:10px 0;
+opacity:.85;
+transition:.2s;
+}
+
+.admin-sidebar a:hover{
+opacity:1;
+transform:translateX(3px);
+}
+
+/* LOGOUT */
+
+.logout-btn{
+margin-top:auto;
+padding:10px;
+background:crimson;
+border:none;
+color:white;
+cursor:pointer;
+border-radius:6px;
+}
+
+/* MAIN */
+
+.admin-main{
+flex:1;
+padding:40px;
+}
+
+/* ================= ADMIN HEADER ================= */
+
+.admin-header{
+display:flex;
+justify-content:space-between;
+align-items:center;
+margin-bottom:25px;
+}
+
+.admin-search{
+padding:10px 14px;
+border-radius:8px;
+border:1px solid #ddd;
+width:260px;
+}
+
+/* ================= ADMIN CARD ================= */
+
+.admin-card{
+background:white;
+border-radius:14px;
+padding:24px;
+margin-bottom:30px;
+
+box-shadow:
+0 6px 18px rgba(0,0,0,.06);
+}
+
+/* ================= FORM GRID ================= */
+
+.admin-form-grid{
+display:grid;
+grid-template-columns:repeat(3,1fr);
+gap:14px;
+margin-top:10px;
+}
+
+/* INPUTS */
+
+.admin-form-grid input,
+.admin-form-grid select{
+padding:10px;
+border-radius:8px;
+border:1px solid #ddd;
+font-size:14px;
+}
+
+/* CHECKBOX GROUP */
+
+.admin-checkbox{
+display:flex;
+gap:20px;
+align-items:center;
+}
+
+/* ================= SIZE STOCK ================= */
+
+.size-stock{
+grid-column:span 2;
+background:#f9fafb;
+padding:16px;
+border-radius:10px;
+border:1px solid #eee;
+}
+
+.size-stock h4{
+margin-bottom:10px;
+}
+
+.size-row{
+display:flex;
+justify-content:space-between;
+align-items:center;
+margin-bottom:8px;
+}
+
+.size-row input{
+width:80px;
+padding:6px;
+border-radius:6px;
+border:1px solid #ddd;
+}
+
+/* ================= IMAGE UPLOAD ================= */
+
+.image-drop-zone{
+border:2px dashed #ddd;
+border-radius:10px;
+padding:20px;
+text-align:center;
+cursor:pointer;
+grid-column:span 3;
+background:#fafafa;
+}
+
+.image-drop-zone p{
+margin-top:8px;
+font-size:13px;
+color:#666;
+}
+
+/* PREVIEW */
+
+.preview-grid{
+display:flex;
+gap:10px;
+flex-wrap:wrap;
+margin-top:12px;
+}
+
+.preview-grid img{
+width:70px;
+height:70px;
+object-fit:cover;
+border-radius:6px;
+border:1px solid #eee;
+}
+
+/* ================= BUTTONS ================= */
+
+.primary-btn{
+background:linear-gradient(135deg,#ff6b3d,#ff915f);
+color:white;
+border:none;
+padding:12px;
+border-radius:999px;
+cursor:pointer;
+grid-column:span 3;
+}
+
+.primary-btn:hover{
+opacity:.9;
+}
+
+.edit-btn{
+background:#1677ff;
+border:none;
+color:white;
+padding:6px 12px;
+border-radius:6px;
+cursor:pointer;
+}
+
+.delete-btn{
+background:#ff4d4f;
+border:none;
+color:white;
+padding:6px 12px;
+border-radius:6px;
+cursor:pointer;
+}
+
+.bulk-delete-btn{
+background:#ff4d4f;
+color:white;
+border:none;
+padding:10px 16px;
+border-radius:8px;
+margin-bottom:20px;
+cursor:pointer;
+}
+
+/* ================= PRODUCT TABLE ================= */
+
+.admin-table{
+display:grid;
+gap:10px;
+}
+
+.admin-row{
+display:grid;
+grid-template-columns:
+40px
+60px
+1fr
+120px
+80px
+80px;
+
+align-items:center;
+padding:12px;
+border-radius:10px;
+background:#fafafa;
+transition:.2s;
+}
+
+.admin-row:hover{
+background:#f3f4f6;
+}
+
+.admin-row img{
+width:50px;
+height:50px;
+object-fit:cover;
+border-radius:6px;
+}
+
+/* TEXT */
+
+.product-name{
+font-weight:600;
+}
+
+.product-price{
+color:#ff6b3d;
+font-weight:600;
+}
+
+/* ================= ADMIN LOGIN ================= */
+
+.admin-login{
+display:flex;
+justify-content:center;
+align-items:center;
+height:100vh;
+background:#111827;
+}
+
+.admin-login-card{
+background:white;
+padding:40px;
+border-radius:12px;
+width:300px;
+}
+
+.admin-login-card input{
+width:100%;
+padding:10px;
+margin-bottom:12px;
+border-radius:6px;
+border:1px solid #ddd;
+}
+
+/* ================= SHOWCASE ADMIN ================= */
+
+.admin-showcase{
+padding:40px;
+}
+
+.admin-title{
+font-size:26px;
+margin-bottom:25px;
+}
+
+.upload-box{
+border:2px dashed #ccc;
+padding:30px;
+text-align:center;
+border-radius:12px;
+margin-bottom:20px;
+cursor:pointer;
+}
+
+.admin-input{
+width:100%;
+padding:12px;
+margin-bottom:15px;
+border-radius:8px;
+border:1px solid #ddd;
+}
+
+.video-preview{
+width:100%;
+border-radius:10px;
+margin-bottom:20px;
+}
+
+.admin-btn{
+padding:12px 18px;
+background:#ff6b3d;
+border:none;
+color:white;
+font-weight:600;
+border-radius:8px;
+cursor:pointer;
+}
+
+.admin-btn:hover{
+background:#ff5124;
+}

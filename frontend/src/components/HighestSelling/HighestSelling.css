@@ -1,0 +1,196 @@
+/* ===== SECTION ===== */
+
+.lux-selling {
+  padding: 100px 0;
+  background: #0f172a;
+}
+
+.lux-container {
+  max-width: 1500px;     /* Wider container */
+  margin: 0 auto;
+  padding: 0 40px;       /* Reduce side spacing */
+}
+
+/* ===== HEADER ===== */
+
+.lux-header {
+  text-align: center;
+  margin-bottom: 70px;
+}
+
+.lux-header h2 {
+  font-size: 38px;
+  font-weight: 900;
+  margin-bottom: 12px;
+  color:#ff6b3d;
+
+}
+
+.lux-header p {
+  font-size: 15px;
+  opacity: 0.6;
+  color:#000000;
+}
+
+/* ===== GRID (4 PER ROW) ===== */
+
+.lux-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 40px;
+}
+
+/* Responsive */
+@media (max-width: 1200px) {
+  .lux-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+@media (max-width: 900px) {
+  .lux-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 600px) {
+  .lux-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* ===== CARD ===== */
+
+.lux-card {
+  position: relative;   /* ADD THIS */
+  background: #111827;
+  border-radius: 18px;
+  overflow: hidden;
+  transition: transform 0.25s ease;
+}
+
+.lux-card:hover {
+  transform: translateY(-5px);
+}
+
+/* ===== IMAGE ===== */
+
+.lux-image {
+  aspect-ratio: 1 / 1;   /* Square image */
+  background: #f2f2f2;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+}
+
+.lux-image img {
+  width: 90%;
+  height: 90%;
+  object-fit: contain;
+  transition: transform 0.4s ease;
+}
+
+.lux-card:hover .lux-image img {
+  transform: scale(1.05);
+}
+
+/* ===== INFO ===== */
+
+.lux-info {
+  padding: 20px 22px 24px;
+}
+
+.product-title {
+  font-size: 16px;
+  font-weight: 500;
+  margin-bottom: 6px;
+  color: #fff;
+}
+
+.price {
+  font-size: 14px;
+  opacity: 0.6;
+  margin-bottom: 16px;
+  color: #fff;
+}
+
+/* ===== ACTIONS ===== */
+
+.lux-actions {
+  display: flex;
+  gap: 10px;
+}
+
+.lux-actions button {
+  flex: 1;
+  padding: 8px 0;
+  font-size: 13px;
+  border-radius: 999px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+/* Add */
+.ghost {
+  background: transparent;
+  border: 1px solid rgba(255,255,255,0.3);
+  color: #fff;
+}
+
+.ghost:hover {
+  background: linear-gradient(135deg, #ff6b3d, #ff915f);
+}
+
+/* Buy */
+.primary {
+  background: transparent;
+  color: #ffffff;
+  border: 1px solid rgba(255,255,255,0.3);
+}
+
+.primary:hover {
+  opacity: 0.9;
+  background: linear-gradient(135deg, #ff6b3d, #ff915f);
+}
+
+/* ===== WISHLIST BUTTON ===== */
+/* ===== WISHLIST BUTTON ===== */
+
+.wishlist-btn {
+  position: absolute;
+  top: 12px;
+  right: 12px;
+  width: 38px;
+  height: 38px;
+  border-radius: 50%;
+  background: #fff;
+  border: none;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: 0.3s ease;
+  z-index: 10;
+}
+
+.heart-icon {
+  width: 22px;
+  height: 22px;
+  fill: #bbb;
+  transition: fill 0.3s ease;
+}
+
+.heart-icon.active {
+  fill: #e60023;
+}
+
+.heart-icon.pop {
+  animation: heartPop 0.35s ease;
+}
+
+@keyframes heartPop {
+  0% { transform: scale(1); }
+  40% { transform: scale(1.35); }
+  100% { transform: scale(1); }
+}

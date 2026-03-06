@@ -1,0 +1,24 @@
+@font-face {
+  font-family: "Sakana";
+  src: url("/src/assets/fonts/Sakana-Regular.otf") format("opentype");
+  font-weight: normal;
+  font-style: normal;
+  font-display: swap;
+}
+
+body {
+  margin: 0;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI",
+  sans-serif;
+  background: #f6f7fb;
+}
+/* HOME PAGE BACKGROUND */
+/* HOME PAGE BACKGROUND */
+.home-page {
+  min-height: 100vh;
+  background: linear-gradient(
+    180deg,
+    #ffffff 0%,
+    #070b1a 100%
+  );
+}

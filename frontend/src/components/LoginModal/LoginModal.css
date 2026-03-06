@@ -1,0 +1,40 @@
+.login-backdrop {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.6);
+  z-index: 2000;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.login-modal {
+  background: #0b1d3a;
+  padding: 30px;
+  width: 320px;
+  border-radius: 14px;
+  color: #fff;
+}
+
+.login-modal input {
+  width: 100%;
+  padding: 10px;
+  margin-bottom: 14px;
+  border-radius: 8px;
+  border: none;
+}
+
+.login-submit {
+  width: 100%;
+  padding: 10px;
+  background: linear-gradient(135deg, #ff6b3d, #ff915f);
+  border: none;
+  border-radius: 20px;
+  font-weight: 600;
+}
+
+.login-close {
+  margin-top: 14px;
+  text-align: center;
+  cursor: pointer;
+}

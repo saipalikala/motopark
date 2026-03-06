@@ -1,0 +1,175 @@
+/* ================= PAGE ================= */
+
+.orders-page{
+max-width:1000px;
+margin:auto;
+padding:40px 20px;
+}
+
+.orders-page h2{
+font-size:28px;
+margin-bottom:30px;
+color:#0b1d3a;
+}
+
+
+/* ================= NO ORDERS ================= */
+
+.no-orders{
+padding:40px;
+text-align:center;
+color:#666;
+font-size:16px;
+}
+
+
+/* ================= ORDER CARD ================= */
+
+.order-card{
+border:1px solid #eee;
+border-radius:12px;
+padding:20px;
+margin-bottom:25px;
+background:white;
+box-shadow:0 6px 18px rgba(0,0,0,0.05);
+transition:0.25s;
+}
+
+.order-card:hover{
+box-shadow:0 12px 30px rgba(0,0,0,0.08);
+}
+
+
+/* ================= HEADER ================= */
+
+.order-header{
+display:flex;
+justify-content:space-between;
+align-items:center;
+margin-bottom:15px;
+font-size:14px;
+}
+
+
+/* ================= STATUS ================= */
+
+.status{
+padding:6px 12px;
+border-radius:20px;
+font-size:12px;
+font-weight:600;
+text-transform:capitalize;
+}
+
+/* placed */
+.status.placed{
+background:#e8f2ff;
+color:#2a5bd7;
+}
+
+/* processing */
+.status.processing{
+background:#fff5e6;
+color:#ff9b21;
+}
+
+/* shipped */
+.status.shipped{
+background:#e8fff0;
+color:#2aa845;
+}
+
+/* delivered */
+.status.delivered{
+background:#e6f7ff;
+color:#0077cc;
+}
+
+/* cancelled */
+.status.cancelled{
+background:#ffe6e6;
+color:#e60023;
+}
+
+
+/* ================= ORDER ITEMS ================= */
+
+.order-items{
+display:flex;
+flex-direction:column;
+gap:12px;
+margin-bottom:20px;
+}
+
+
+/* SINGLE ITEM */
+
+.order-item{
+display:flex;
+align-items:center;
+gap:12px;
+border:1px solid #f0f0f0;
+border-radius:8px;
+padding:10px;
+}
+
+
+/* IMAGE */
+
+.order-item img{
+width:60px;
+height:60px;
+object-fit:cover;
+border-radius:6px;
+}
+
+
+/* INFO */
+
+.item-info{
+display:flex;
+flex-direction:column;
+}
+
+.item-info p{
+margin:0;
+font-weight:500;
+}
+
+.item-info span{
+font-size:13px;
+color:#666;
+}
+
+
+/* ================= TOTAL ================= */
+
+.order-total{
+margin-top:15px;
+font-weight:600;
+font-size:16px;
+text-align:right;
+color:#0b1d3a;
+}
+
+
+/* ================= MOBILE ================= */
+
+@media(max-width:700px){
+
+.order-header{
+flex-direction:column;
+align-items:flex-start;
+gap:8px;
+}
+
+.order-item{
+flex-direction:row;
+}
+
+.order-item img{
+width:55px;
+height:55px;
+}
+
+}

@@ -1,0 +1,73 @@
+.brand-collab {
+  padding: 100px 0;
+  background: #ffffff;
+  overflow: hidden;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* Track */
+.brand-track {
+  display: flex;
+  align-items: center;
+  width: max-content;
+  animation: scrollBrands 40s linear infinite;
+}
+
+/* Pause marquee ONLY when a brand image is hovered */
+.brand-collab:has(.brand-card img:hover) .brand-track {
+  animation-play-state: paused;
+}
+
+/* Row */
+.brand-row {
+  display: flex;
+  align-items: center;
+}
+
+/* Brand Card */
+.brand-card {
+  width: 240px;
+  height: 120px;
+  margin: 0 36px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  background: #ffffff;
+  border: 1px solid rgba(0, 0, 0, 0.06);
+  border-radius: 12px;
+
+  filter: grayscale(100%);
+  opacity: 0.65;
+
+  transition: all 0.4s ease;
+}
+
+.brand-card img {
+  max-width: 150px;
+  max-height: 64px;
+  object-fit: contain;
+}
+
+/* Hover luxury effect */
+.brand-card:hover {
+  filter: grayscale(0%);
+  opacity: 1;
+  transform: translateY(-6px) scale(1.05);
+  box-shadow: 0 14px 32px rgba(0, 0, 0, 0.12);
+  border-color: rgba(255, 107, 61, 0.4);
+}
+
+/* Seamless scroll */
+@keyframes scrollBrands {
+  from {
+    transform: translateX(0);
+  }
+  to {
+    transform: translateX(-33.3333%);
+  }
+}

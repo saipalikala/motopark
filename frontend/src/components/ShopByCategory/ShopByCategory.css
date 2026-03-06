@@ -1,0 +1,267 @@
+.shop-category {
+  padding: 90px 60px;
+}
+
+/* HEADER */
+.shop-header {
+  margin-bottom: 30px;
+}
+
+.shop-tabs {
+  display: flex;
+  gap: 36px;
+}
+
+.shop-tab {
+  background: none;
+  border: none;
+  font-size: 14px;
+  font-weight: 600;
+  letter-spacing: 1px;
+  color: #aaa;
+  cursor: pointer;
+}
+
+.shop-tab.active {
+  color: #000;
+}
+
+/* RAIL WRAPPER */
+.shop-rail-wrapper {
+  position: relative;
+}
+
+.scroll-btn {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  background: rgba(255, 255, 255, 0.9);
+  border: none;
+  font-size: 28px;
+  font-weight: bold;
+  cursor: pointer;
+  padding: 10px 14px;
+  border-radius: 50%;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+  transition: all 0.3s ease;
+  z-index: 10;
+}
+
+.scroll-btn:hover {
+  background: rgba(255, 255, 255, 1);
+  transform: translateY(-50%) scale(1.1);
+}
+
+.scroll-btn.left {
+  left: -20px;
+}
+
+.scroll-btn.right {
+  right: -20px;
+}
+
+/* RAIL */
+.shop-rail {
+  display: flex;
+  gap: 28px;
+  overflow-x: auto;
+  scroll-behavior: smooth;
+}
+
+.shop-rail::-webkit-scrollbar {
+  display: none;
+}
+
+/* Bounce animation when clicking arrows */
+.scroll-anim {
+  animation: scrollBounce 0.4s ease;
+}
+
+@keyframes scrollBounce {
+  0%   { transform: scale(1); }
+  30%  { transform: scale(0.98); }
+  60%  { transform: scale(1.02); }
+  100% { transform: scale(1); }
+}
+
+/* CARD */
+.shop-card {
+  position: relative;
+  min-width: 240px;
+  background: #fff;
+  text-align: center;
+  border-radius: 12px;
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.08);
+  padding: 16px;
+  transition: transform 0.3s ease;
+}
+
+.shop-card:hover {
+  transform: translateY(-6px);
+}
+
+.shop-card img {
+  width: 100%;
+  height: 260px;
+  object-fit: contain;
+  margin-bottom: 16px;
+}
+
+.shop-card h4 {
+  font-size: 14px;
+  color: #111;
+  margin-bottom: 8px;
+}
+
+.price-row {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+}
+
+.price-row .old {
+  text-decoration: line-through;
+  color: #aaa;
+}
+
+/* WISHLIST */
+.wish-btn {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  border: none;
+  background: #fff;
+  border-radius: 50%;
+  padding: 6px;
+  cursor: pointer;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+}
+
+.wish-btn.active {
+  color: #ff3b3b;
+}
+
+/* DISCOUNT */
+.discount-pill {
+  position: absolute;
+  top: 10px;
+  left: 10px;
+  background: #ffd600;
+  font-size: 11px;
+  padding: 4px 8px;
+  border-radius: 20px;
+  font-weight: 600;
+}
+
+/* ================= ACTIONS ================= */
+
+.card-actions {
+  display: flex;
+  gap: 10px;  /* spacing between buttons */
+  margin-top: 14px;
+}
+
+.action-btn {
+  flex: 1;
+  padding: 12px;
+  border: none;
+  font-weight: 600;
+  font-size: 13px;
+  cursor: pointer;
+  border-radius: 999px;   /* same pill shape */
+  transition: all 0.3s ease;
+}
+
+/* ADD TO CART */
+.add-cart {
+  background: #000;
+  color: #fff;
+}
+
+/* BUY NOW */
+.buy-now {
+  background: linear-gradient(135deg, #ff6b3d, #ff915f);
+  color: #fff;
+}
+
+/* HOVER EFFECT */
+.action-btn:hover {
+  opacity: 0.9;
+  transform: translateY(-2px);
+}
+.new-badge {
+  position: absolute;
+  top: 10px;
+  left: 10px;
+  background: #111;
+  color: #fff;
+  font-size: 11px;
+  padding: 4px 8px;
+  border-radius: 20px;
+}
+
+.stock-badge {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  background: #ff3b3b;
+  color: #fff;
+  font-size: 11px;
+  padding: 4px 8px;
+  border-radius: 20px;
+}
+
+.sort-select {
+  padding: 6px 10px;
+  margin-left: 15px;
+}
+
+.load-more {
+  padding: 10px 20px;
+  background: #111;
+  color: #fff;
+  border: none;
+  cursor: pointer;
+}
+/* IMAGE WRAPPER */
+
+.product-image-wrapper{
+position:relative;
+width:100%;
+height:260px;
+overflow:hidden;
+cursor:pointer;
+}
+
+/* PRIMARY IMAGE */
+
+.img-primary{
+width:100%;
+height:100%;
+object-fit:contain;
+display:block;
+transition:opacity .35s ease;
+}
+
+/* HOVER IMAGE */
+
+.img-hover{
+position:absolute;
+top:0;
+left:0;
+width:100%;
+height:100%;
+object-fit:contain;
+opacity:0;
+transition:opacity .35s ease;
+}
+
+/* HOVER EFFECT */
+
+.shop-card:hover .img-primary{
+opacity:0;
+}
+
+.shop-card:hover .img-hover{
+opacity:1;
+}

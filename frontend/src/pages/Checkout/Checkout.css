@@ -1,0 +1,222 @@
+/* ============================= */
+/* ===== CHECKOUT PAGE ========= */
+/* ============================= */
+
+.checkout-page {
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  gap: 50px;
+  padding: 80px;
+  background: #f6f8fc;
+  min-height: 100vh;
+  font-family: "Poppins", sans-serif;
+}
+
+/* ================= LEFT SIDE ================= */
+
+.checkout-left h2 {
+  margin: 30px 0 15px;
+  font-size: 20px;
+  font-weight: 600;
+}
+
+.checkout-left input {
+  width: 100%;
+  padding: 12px 14px;
+  margin-bottom: 14px;
+  border-radius: 10px;
+  border: 1px solid #ddd;
+  font-size: 14px;
+  transition: 0.3s ease;
+}
+
+.checkout-left input:focus {
+  outline: none;
+  border-color: #ff6b3d;
+  box-shadow: 0 0 0 2px rgba(255,107,61,0.2);
+}
+
+.row {
+  display: flex;
+  gap: 12px;
+}
+
+/* ================= PAYMENT ================= */
+
+.payment-options {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin-top: 10px;
+}
+
+.payment-options label {
+  background: #fff;
+  padding: 10px 14px;
+  border-radius: 10px;
+  border: 1px solid #ddd;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+.payment-options label:hover {
+  border-color: #ff6b3d;
+}
+
+/* ================= RIGHT SIDE ================= */
+
+.checkout-right {
+  background: #fff;
+  padding: 30px;
+  border-radius: 16px;
+  box-shadow: 0 15px 40px rgba(0,0,0,0.08);
+  height: fit-content;
+}
+
+.checkout-right h2 {
+  margin-bottom: 20px;
+}
+
+.order-item {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  margin-bottom: 18px;
+}
+
+.order-item img {
+  width: 65px;
+  height: 65px;
+  object-fit: contain;
+  border-radius: 10px;
+  background: #f4f4f4;
+  padding: 6px;
+}
+
+.order-item p {
+  margin: 0;
+  font-size: 14px;
+  font-weight: 500;
+}
+
+.order-item span {
+  font-size: 12px;
+  color: #777;
+}
+
+/* ================= COUPON ================= */
+
+.coupon {
+  display: flex;
+  gap: 10px;
+  margin-top: 20px;
+}
+
+.coupon input {
+  flex: 1;
+  padding: 10px;
+  border-radius: 10px;
+  border: 1px solid #ddd;
+}
+
+.coupon button {
+  padding: 10px 16px;
+  border: none;
+  border-radius: 10px;
+  background: #000;
+  color: #fff;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+.coupon button:hover {
+  opacity: 0.85;
+}
+
+/* ================= SUMMARY ================= */
+
+.summary {
+  margin-top: 25px;
+}
+
+.summary div {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 10px;
+  font-size: 14px;
+}
+
+.summary .discount {
+  color: #28a745;
+  font-weight: 500;
+}
+
+.summary .total {
+  margin-top: 15px;
+  padding-top: 12px;
+  border-top: 1px solid #eee;
+  font-size: 18px;
+}
+
+/* ================= BUTTON ================= */
+
+.place-order-btn {
+  width: 100%;
+  margin-top: 25px;
+  padding: 14px;
+  border: none;
+  border-radius: 999px;
+  font-weight: 600;
+  font-size: 15px;
+  cursor: pointer;
+  background: linear-gradient(135deg,#ff6b3d,#ff915f);
+  color: #fff;
+  transition: 0.3s ease;
+}
+
+.place-order-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 20px rgba(255,107,61,0.4);
+}
+
+/* ================= EMPTY STATE ================= */
+
+.checkout-empty {
+  text-align: center;
+  padding: 120px 20px;
+}
+
+.checkout-empty h2 {
+  margin-bottom: 20px;
+}
+
+.checkout-empty button {
+  padding: 12px 28px;
+  border-radius: 999px;
+  border: none;
+  background: #000;
+  color: #fff;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+.checkout-empty button:hover {
+  opacity: 0.8;
+}
+
+/* ================= RESPONSIVE ================= */
+
+@media (max-width: 900px) {
+  .checkout-page {
+    grid-template-columns: 1fr;
+    padding: 40px 20px;
+  }
+
+  .checkout-right {
+    margin-top: 40px;
+  }
+
+  .row {
+    flex-direction: column;
+  }
+}

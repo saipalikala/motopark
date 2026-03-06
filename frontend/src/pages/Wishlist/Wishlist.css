@@ -1,0 +1,149 @@
+/* =========================
+   WISHLIST SECTION
+========================= */
+
+.lux-wishlist {
+  min-height: 100vh;
+  padding: 100px 80px;
+  background: linear-gradient(180deg, #ffffff 0%, #070b1a 100%);
+  color: #e6ecff;
+}
+
+/* HEADER */
+
+.wishlist-header h1 {
+  font-size: 32px;
+  color: #ff6b3d;
+  margin-bottom: 6px;
+}
+
+.wishlist-header span {
+  color: rgba(230,236,255,0.7);
+}
+
+/* LAYOUT */
+
+.wishlist-layout {
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  gap: 40px;
+  margin-top: 40px;
+}
+
+.wishlist-items {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+/* CARD */
+
+.wishlist-card {
+  display: flex;
+  gap: 24px;
+  padding: 24px;
+  border-radius: 20px;
+  background: rgba(255,255,255,0.05);
+  backdrop-filter: blur(14px);
+  align-items: center;
+}
+
+.wishlist-card img {
+  width: 120px;
+  height: 120px;
+  border-radius: 14px;
+  object-fit: cover;
+  background: #fff;
+}
+
+/* INFO */
+
+.wishlist-info {
+  flex: 1;
+}
+
+.wishlist-info h4 {
+  font-size: 18px;
+  color: #ffffff;
+  margin-bottom: 6px;
+}
+
+.price {
+  color: #ff915f;
+  font-weight: 600;
+  margin-bottom: 12px;
+}
+
+/* ACTIONS */
+
+.wishlist-actions {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.add-cart {
+  padding: 10px 18px;
+  border-radius: 24px;
+  border: none;
+  background: linear-gradient(135deg,#ff6b3d,#ff915f);
+  color: #fff;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+.add-cart:hover {
+  transform: translateY(-2px);
+}
+
+.remove {
+  background: none;
+  border: none;
+  color: rgba(230,236,255,0.6);
+  cursor: pointer;
+}
+
+.remove:hover {
+  color: #ff6b3d;
+}
+
+/* EMPTY STATE */
+
+.wishlist-empty {
+  text-align: center;
+  margin-top: 100px;
+}
+
+.wishlist-empty h3 {
+  color: #ffffff;
+  margin-bottom: 10px;
+}
+
+.wishlist-empty p {
+  color: rgba(230,236,255,0.7);
+  margin-bottom: 20px;
+}
+
+.wishlist-empty button {
+  padding: 12px 28px;
+  border-radius: 24px;
+  border: none;
+  background: linear-gradient(135deg,#ff6b3d,#ff915f);
+  color: #fff;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+.wishlist-empty button:hover {
+  transform: translateY(-2px);
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 1000px) {
+  .wishlist-layout {
+    grid-template-columns: 1fr;
+  }
+}

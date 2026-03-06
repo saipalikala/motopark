@@ -1,0 +1,5 @@
+@font-face {
+  font-family: "Sakana";
+  src: url("/fonts/Sakana-Regular.otf") format("opentype");
+  font-weight: normal;
+}

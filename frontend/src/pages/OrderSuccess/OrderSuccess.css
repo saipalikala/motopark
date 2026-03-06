@@ -1,0 +1,41 @@
+/* ============================= */
+/* ===== ORDER SUCCESS ========= */
+/* ============================= */
+
+.success-page {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  background: #f6f8fc;
+  text-align: center;
+  font-family: "Poppins", sans-serif;
+}
+
+.success-page h1 {
+  font-size: 32px;
+  margin-bottom: 15px;
+}
+
+.success-page p {
+  font-size: 16px;
+  margin: 5px 0;
+}
+
+.success-page button {
+  margin-top: 30px;
+  padding: 14px 30px;
+  border-radius: 999px;
+  border: none;
+  background: linear-gradient(135deg,#ff6b3d,#ff915f);
+  color: #fff;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+.success-page button:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 20px rgba(255,107,61,0.4);
+}

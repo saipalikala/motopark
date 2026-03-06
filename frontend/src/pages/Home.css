@@ -1,0 +1,21 @@
+.home-page section {
+  position: relative;
+    background: linear-gradient(180deg, #ffffff 0%, #070b1a 100%);
+  color: #e6ecff;
+    /* background: linear-gradient(
+    to right,
+    transparent,
+    rgba(255,255,255,0.15),
+    transparent
+  ); */
+}
+
+.home-page section::after {
+  content: "";
+  display: block;
+  height: 1px;
+  margin: 80px auto 0;
+  width: 80%;
+
+
+}

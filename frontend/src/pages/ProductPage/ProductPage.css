@@ -1,0 +1,166 @@
+.product-page {
+  padding: 70px;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 60px;
+}
+
+/* IMAGE */
+
+.zoom-container {
+  overflow: hidden;
+  border-radius: 16px;
+}
+
+.zoom-container img {
+  width: 100%;
+  transition: transform .4s ease;
+}
+
+.zoom-container:hover img {
+  transform: scale(1.15);
+}
+
+.thumbnail-row {
+  display: flex;
+  gap: 10px;
+  margin-top: 12px;
+}
+
+.thumb {
+  width: 70px;
+  cursor: pointer;
+  opacity: .6;
+}
+
+.thumb.active {
+  opacity: 1;
+}
+
+/* INFO */
+
+.product-info h1 {
+  font-size: 34px;
+}
+
+.rating {
+  margin: 8px 0;
+  color: #f59e0b;
+}
+
+.price-row {
+  margin: 12px 0;
+}
+
+.price {
+  font-size: 24px;
+  font-weight: bold;
+}
+
+.old-price {
+  margin-left: 12px;
+  text-decoration: line-through;
+  color: gray;
+}
+
+.stock.in {
+  color: green;
+}
+
+.stock.out {
+  color: red;
+}
+
+/* SIZE */
+
+.size-options {
+  display: flex;
+  gap: 10px;
+  margin-top: 6px;
+}
+
+.size-options button {
+  padding: 8px 14px;
+  border: 1px solid #ddd;
+  background: white;
+  cursor: pointer;
+}
+
+.size-options button.active {
+  background: black;
+  color: white;
+}
+
+/* ACTIONS */
+
+.actions {
+  display: flex;
+  gap: 12px;
+  margin-top: 20px;
+}
+
+.add-cart {
+  background: black;
+  color: white;
+  padding: 12px 20px;
+}
+
+.buy-now {
+  background: #ff6b3d;
+  color: white;
+  padding: 12px 20px;
+}
+
+.wishlist {
+  border: 1px solid #ddd;
+  padding: 12px 20px;
+}
+
+/* RELATED */
+
+.related-section {
+  grid-column: span 2;
+  margin-top: 60px;
+}
+
+.related-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill,minmax(200px,1fr));
+  gap: 20px;
+}
+
+.related-card {
+  cursor: pointer;
+}
+
+.related-card img {
+  width: 100%;
+}
+
+/* REVIEWS */
+
+.reviews {
+  grid-column: span 2;
+  margin-top: 40px;
+}
+
+.review {
+  border-top: 1px solid #eee;
+  padding: 14px 0;
+}
+
+/* STICKY BUY */
+
+.sticky-buy {
+  position: sticky;
+  bottom: 0;
+
+  background: white;
+  padding: 14px;
+
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+  box-shadow: 0 -5px 15px rgba(0,0,0,.08);
+}

@@ -1,0 +1,109 @@
+.carousel-admin {
+  padding: 30px;
+}
+
+.carousel-admin h2 {
+  margin-bottom: 25px;
+}
+
+/* FORM */
+
+.carousel-form {
+  display: grid;
+  grid-template-columns: 160px 1fr 1fr 1fr auto;
+  gap: 15px;
+  margin-bottom: 40px;
+  align-items: center;
+}
+
+/* IMAGE UPLOAD */
+
+.image-upload img {
+  width: 140px;
+  height: 90px;
+  object-fit: cover;
+  border-radius: 10px;
+}
+
+.upload-box {
+  width: 140px;
+  height: 90px;
+  border: 2px dashed #ccc;
+  border-radius: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  font-size: 13px;
+}
+
+/* INPUTS */
+
+.carousel-form input {
+  padding: 10px;
+  border-radius: 8px;
+  border: 1px solid #ddd;
+}
+
+/* ADD BUTTON */
+
+.add-slide {
+  background: linear-gradient(135deg,#ff6b3d,#ff915f);
+  color: white;
+  border: none;
+  padding: 10px 16px;
+  border-radius: 999px;
+  cursor: pointer;
+}
+
+/* GRID */
+
+.carousel-grid {
+  display: grid;
+  gap: 20px;
+}
+
+/* CARD */
+
+.carousel-card {
+  display: flex;
+  gap: 20px;
+  align-items: center;
+
+  padding: 16px;
+  border-radius: 14px;
+  background: white;
+
+  box-shadow: 0 6px 20px rgba(0,0,0,.08);
+}
+
+.carousel-card img {
+  width: 160px;
+  height: 90px;
+  object-fit: cover;
+  border-radius: 10px;
+}
+
+.carousel-info {
+  flex: 1;
+}
+
+.carousel-info h4 {
+  margin-bottom: 5px;
+}
+
+.carousel-info span {
+  font-size: 13px;
+  color: gray;
+}
+
+/* DELETE */
+
+.delete-btn {
+  background: #ff4d4f;
+  border: none;
+  color: white;
+  padding: 8px 14px;
+  border-radius: 8px;
+  cursor: pointer;
+}
